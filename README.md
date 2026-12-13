@@ -1,1 +1,16 @@
-Innovative AI Snake Game: Harnessing the power of NEAT (NeuroEvolution of Augmenting Topologies) to evolve intelligent agents for the classic Snake game. This cutting-edge project showcases advanced machine learning techniques, combining neural networks and genetic algorithms. Featuring real-time pygame visualization, the AI learns to navigate, avoid obstacles, and optimize food collection strategies. With customizable parameters and fitness functions, this project demonstrates the potential of evolutionary computation in game AI. Perfect for those interested in artificial intelligence, game development, and computational intelligence.
+# NEAT Snake
+
+A Snake game in which the player learns by neuroevolution (NEAT).
+
+## How it works
+
+- Game and training loop: `gpu_test.py` (runs on the CPU)
+- Network and evolution settings: `config-feedforward.txt`
+- Graphics with pygame
+
+## Run it
+
+```bash
+pip install pygame neat-python numpy
+python gpu_test.py
+```
